@@ -2,8 +2,8 @@ name: Build
 
 on:
   schedule:
-    # 09:00 AM UTC+7
-    - cron: '0 2 * * *'
+    # 09:30 AM UTC+7
+    - cron: '30 2 * * *'
 
   workflow_dispatch:
     inputs:
